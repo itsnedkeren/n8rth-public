@@ -4,7 +4,8 @@ N8RTH look for Alliance Auth's public pages (login and sign-up): aurora backgrou
 
 - `templates/public/base.html` replaces Auth's own `public/base.html`
 - `static/allianceauth/authentication/img/background.jpg` replaces Auth's background
-- `static/n8rth/public/` holds the logos
+- `templates/allianceauth/opengraph.html` + `icons.html` give links to the site the N8RTH banner and an aurora-green bar in Discord
+- `static/n8rth/public/` holds the logos and the link banner (`og-image.jpg`)
 
 ## Install / update on app4
 
