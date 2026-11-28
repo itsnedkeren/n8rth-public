@@ -52,12 +52,27 @@
             }
 
             .n8-brand {
-                width: min(440px, 86vw);
+                display: flex;
+                align-items: center;
+                gap: clamp(.75rem, 2.5vw, 1.4rem);
+                width: min(470px, 90vw);
                 margin-bottom: clamp(1.5rem, 4vh, 2.5rem);
-                filter: drop-shadow(0 4px 18px rgb(0 0 0 / 0.55));
             }
 
-            .n8-brand img { width: 100%; height: auto; display: block; }
+            .n8-brand img { height: auto; display: block; }
+
+            .n8-phoenix {
+                width: 27%;
+                filter: brightness(1.25) contrast(1.05)
+                    drop-shadow(0 0 1px rgb(111 240 200 / 0.55))
+                    drop-shadow(0 0 16px rgb(111 240 200 / 0.28))
+                    drop-shadow(0 6px 18px rgb(0 0 0 / 0.6));
+            }
+
+            .n8-wordmark {
+                width: 73%;
+                filter: drop-shadow(0 4px 18px rgb(0 0 0 / 0.55));
+            }
 
             .n8-content { width: 100%; }
 
@@ -192,7 +207,8 @@
     <body>
         <div class="n8-page">
             <div class="n8-brand">
-                <img src="{% static 'n8rth/public/n8rth-logo.png' %}" alt="N8RTH - The Northerners">
+                <img class="n8-phoenix" src="{% static 'n8rth/public/n8rth-phoenix.png' %}" alt="">
+                <img class="n8-wordmark" src="{% static 'n8rth/public/n8rth-wordmark.png' %}" alt="N8RTH - The Northerners">
             </div>
 
             <div class="n8-content container-fluid">
