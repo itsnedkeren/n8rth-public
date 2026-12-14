@@ -203,9 +203,10 @@
                 transition: filter .15s ease, background-color .15s ease;
             }
 
+            /* dark text: white on this green is 2.3 to 1, the navy is 5.3 to 1 or better across the gradient */
             .card-login .btn.text-bg-primary {
                 background: linear-gradient(135deg, #2fbf9a, #2a8fbf) !important;
-                color: #fff !important;
+                color: #04101c !important;
                 border: 0;
             }
 
@@ -237,7 +238,11 @@
             .card-login .form-text { color: var(--n8-muted); }
 
             .card-login .btn-primary {
+                --bs-btn-color: #04101c;
+                --bs-btn-hover-color: #04101c;
+                --bs-btn-active-color: #04101c;
                 width: 100%;
+                color: #04101c;
                 background: linear-gradient(135deg, #2fbf9a, #2a8fbf);
                 border: 0;
                 border-radius: 10px;
