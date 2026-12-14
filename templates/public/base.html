@@ -235,6 +235,14 @@
                 box-shadow: 0 0 0 .2rem var(--n8-aurora-soft);
             }
 
+            /* the rule above comes after the theme's and took a wrong field's red border away */
+            .card-login .form-control.is-invalid { border-color: #ff6b6b; }
+
+            .card-login .form-control.is-invalid:focus {
+                border-color: #ff6b6b;
+                box-shadow: 0 0 0 .2rem rgb(255 107 107 / 0.25);
+            }
+
             .card-login .form-text { color: var(--n8-muted); }
 
             .card-login .btn-primary {
