@@ -148,12 +148,12 @@
 
             .card-login .card-body > p:last-of-type { margin-bottom: 0; }
 
+            /* underlined: colour alone doesn't tell a link from the text around it for everyone */
             .card-login a.text-reset {
                 color: var(--n8-aurora) !important;
-                text-decoration: none;
+                text-decoration: underline;
+                text-underline-offset: 2px;
             }
-
-            .card-login a.text-reset:hover { text-decoration: underline; }
 
             /* notices (messages and "already logged in") */
             .n8-content .alert {
